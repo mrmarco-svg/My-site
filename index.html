@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="MZOUTI — idées, expériences et solutions numériques. Un studio indépendant qui transforme les idées en expériences utiles.">
+  <meta property="og:title" content="MZOUTI — Le numérique, autrement">
+  <meta property="og:description" content="Des idées ambitieuses. Des expériences simples. Des solutions utiles.">
+  <meta property="og:type" content="website">
+  <title>MZOUTI — Le numérique, autrement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#080b14;--panel:#101625;--panel2:#131d30;--text:#f4f7ff;--muted:#9aa8bf;--line:rgba(174,196,232,.13);--blue:#4d8dff;--cyan:#54d8ed;--purple:#9274ff;--max:1160px;--radius:22px;--shadow:0 24px 80px rgba(0,0,0,.28)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.65;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 78% 8%,rgba(48,104,214,.16),transparent 34%),radial-gradient(ellipse at 10% 48%,rgba(72,58,160,.12),transparent 30%),linear-gradient(180deg,#080b14,#0a1020 60%,#080b14)}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}.container{width:min(var(--max),calc(100% - 44px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#9bc2ff;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:22px;height:1px;background:var(--cyan)}.section{padding:104px 0}.section-head{max-width:680px;margin-bottom:42px}.section-head h2{font:800 clamp(2rem,4.2vw,3.2rem)/1.12 Manrope,sans-serif;letter-spacing:-.055em;margin:14px 0}.section-head p{color:var(--muted);font-size:1.04rem;margin:0}.gradient{background:linear-gradient(100deg,#fff 8%,#9fc4ff 52%,#65dff0);-webkit-background-clip:text;background-clip:text;color:transparent}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border:1px solid transparent;border-radius:12px;font-weight:700;cursor:pointer;transition:.22s ease}.btn:hover{transform:translateY(-2px)}.btn-primary{background:linear-gradient(110deg,#367cff,#5d9bff);color:#fff;box-shadow:0 10px 30px rgba(55,124,255,.24)}.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.035);color:#e8efff}.btn-ghost:hover{border-color:rgba(104,180,255,.55);background:rgba(77,141,255,.08)}.icon{width:18px;height:18px;display:inline-block;flex:none}
+    /* navigation */
+    .site-header{position:fixed;top:0;left:0;right:0;z-index:50;border-bottom:1px solid transparent;transition:.25s;background:rgba(8,11,20,.62);backdrop-filter:blur(18px)}.site-header.scrolled{border-color:var(--line);background:rgba(8,11,20,.9)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:11px;font:800 1.15rem Manrope,sans-serif;letter-spacing:.08em}.brand-mark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#316fe8,#60d9ec);color:#07101e;font-weight:900;box-shadow:0 6px 22px rgba(65,139,255,.25)}.brand small{display:block;color:#8fa2c2;font:600 .55rem 'DM Sans',sans-serif;letter-spacing:.19em;margin-top:-3px}.nav-links{display:flex;align-items:center;gap:29px;color:#bac6da;font-size:.9rem}.nav-links a{transition:.2s}.nav-links a:hover{color:#fff}.nav-actions{display:flex;align-items:center;gap:12px}.menu-toggle{display:none;width:43px;height:43px;border:1px solid var(--line);border-radius:12px;background:#111a2a;color:#fff;cursor:pointer}.menu-toggle span{display:block;width:18px;height:2px;background:#fff;margin:4px auto;border-radius:2px}
+    /* hero */
+    .hero{min-height:760px;padding:155px 0 90px;display:flex;align-items:center;position:relative}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px}.hero h1{font:800 clamp(3rem,6.4vw,5.7rem)/.99 Manrope,sans-serif;letter-spacing:-.075em;margin:22px 0}.hero-copy>p{max-width:570px;color:#aab8cf;font-size:1.1rem;line-height:1.8}.hero-buttons{display:flex;flex-wrap:wrap;gap:13px;margin:31px 0 37px}.trust-row{display:flex;align-items:center;gap:14px;color:#8999b4;font-size:.83rem}.avatars{display:flex;padding-left:5px}.avatars span{width:28px;height:28px;margin-left:-5px;border:2px solid #0b1220;border-radius:50%;display:grid;place-items:center;font-size:.66rem;background:linear-gradient(145deg,#335b9d,#6f5bd1)}.hero-art{min-height:470px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:min(430px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(89,181,255,.22),rgba(70,89,201,.09) 40%,transparent 70%);filter:blur(5px)}.visual-card{position:relative;width:min(430px,100%);padding:23px;border:1px solid rgba(157,190,255,.22);border-radius:26px;background:linear-gradient(145deg,rgba(24,39,66,.88),rgba(12,19,34,.9));box-shadow:0 35px 100px rgba(0,0,0,.38);transform:rotate(-3deg)}.visual-top{display:flex;align-items:center;justify-content:space-between;color:#9fb2d1;font-size:.75rem}.dots{display:flex;gap:5px}.dots i{width:6px;height:6px;background:#5c83c8;border-radius:50%}.visual-main{padding:37px 7px 24px}.visual-main .mini{font-size:.73rem;color:#7e9bc7;letter-spacing:.15em;text-transform:uppercase}.visual-main h3{font:800 2.3rem/1.08 Manrope;margin:12px 0}.visual-main p{color:#9eafc8;font-size:.9rem;max-width:270px}.visual-bars{display:grid;gap:10px;margin-top:27px}.visual-bars span{height:7px;border-radius:20px;background:linear-gradient(90deg,#397cf5,#5ad8eb)}.visual-bars span:nth-child(2){width:77%;opacity:.65}.visual-bars span:nth-child(3){width:52%;opacity:.35}.visual-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:17px;color:#91a4c2;font-size:.72rem}.float-chip{position:absolute;padding:13px 16px;border:1px solid rgba(158,191,255,.2);border-radius:14px;background:rgba(15,26,46,.88);box-shadow:var(--shadow);backdrop-filter:blur(10px);font-size:.78rem;color:#dbe8ff}.float-chip strong{display:block;color:#fff;font-size:1.03rem}.chip-one{top:57px;right:-6px}.chip-two{bottom:45px;left:-14px}.spark{color:var(--cyan);font-size:1.2rem}
+    /* services */
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service-card,.project-card,.step-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(20,30,50,.82),rgba(13,19,32,.88));border-radius:var(--radius);transition:.25s}.service-card{padding:27px}.service-card:hover,.project-card:hover,.step-card:hover{transform:translateY(-5px);border-color:rgba(91,157,255,.4);box-shadow:var(--shadow)}.service-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(145deg,rgba(65,130,255,.2),rgba(80,216,237,.12));color:#75c9ff;margin-bottom:24px}.service-card h3{font:700 1.15rem Manrope;margin:0 0 10px}.service-card p{color:var(--muted);font-size:.92rem;margin:0}.service-link{display:inline-flex;align-items:center;gap:8px;color:#9ec8ff;font-size:.84rem;font-weight:700;margin-top:22px}
+    /* projects */
+    .projects{background:linear-gradient(180deg,transparent,rgba(19,29,49,.42),transparent)}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project-card{overflow:hidden}.project-cover{height:205px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(90,150,255,.28),transparent 65%),linear-gradient(135deg,#172b4d,#111729)}.project-cover:before,.project-cover:after{content:"";position:absolute;border:1px solid rgba(150,190,255,.23);border-radius:50%;width:190px;height:190px}.project-cover:after{width:260px;height:260px}.cover-logo{z-index:1;width:70px;height:70px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(145deg,#5d9bff,#55d9e9);color:#081321;font:900 1.55rem Manrope;box-shadow:0 15px 45px rgba(56,137,255,.35)}.cover-two{background:radial-gradient(circle at 70% 30%,rgba(147,116,255,.3),transparent 60%),linear-gradient(135deg,#241e45,#101729)}.cover-two .cover-logo{background:linear-gradient(145deg,#a48bff,#62c8ff)}.cover-three{background:radial-gradient(circle at 35% 60%,rgba(61,218,198,.23),transparent 60%),linear-gradient(135deg,#123b43,#101729)}.cover-three .cover-logo{background:linear-gradient(145deg,#63e4ca,#8bbaff)}.project-content{padding:22px}.project-meta{display:flex;justify-content:space-between;align-items:center;color:#8fa3c3;font-size:.72rem}.project-content h3{font:700 1.15rem Manrope;margin:13px 0 8px}.project-content p{color:var(--muted);font-size:.88rem;margin:0}.tag{display:inline-block;padding:5px 9px;border-radius:30px;background:rgba(80,145,255,.1);color:#a9caff;font-size:.69rem}
+    /* about / process */
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-panel{padding:32px;border:1px solid var(--line);border-radius:26px;background:linear-gradient(145deg,rgba(24,37,62,.85),rgba(12,19,32,.9));position:relative;overflow:hidden}.about-panel:after{content:"M";position:absolute;right:-18px;bottom:-95px;font:900 19rem Manrope;color:rgba(104,156,255,.055)}.about-stat{display:flex;align-items:flex-start;gap:17px;padding:18px 0;border-bottom:1px solid var(--line);position:relative;z-index:1}.about-stat:last-child{border:0}.stat-number{font:800 2rem Manrope;color:#8fc1ff;min-width:82px}.about-stat p{margin:3px 0 0;color:var(--muted);font-size:.88rem}.about-text h2{font:800 clamp(2rem,4vw,3.2rem)/1.1 Manrope;letter-spacing:-.055em;margin:15px 0 20px}.about-text>p{color:var(--muted);margin-bottom:25px}.check-list{display:grid;gap:12px;padding:0;margin:0 0 28px;list-style:none}.check-list li{display:flex;gap:11px;align-items:center;color:#d2dced;font-size:.92rem}.check{color:#61d9c5;font-weight:900}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step-card{padding:23px}.step-num{font:800 2rem Manrope;color:rgba(120,174,255,.55)}.step-card h3{font:700 1rem Manrope;margin:12px 0 7px}.step-card p{font-size:.85rem;color:var(--muted);margin:0}
+    /* contact */
+    .contact-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;padding:43px;border:1px solid rgba(118,169,255,.2);border-radius:28px;background:radial-gradient(circle at 0% 0%,rgba(65,127,255,.16),transparent 45%),linear-gradient(145deg,#121e34,#0d1423);box-shadow:var(--shadow)}.contact-copy h2{font:800 clamp(2rem,4vw,3rem)/1.1 Manrope;letter-spacing:-.055em;margin:14px 0}.contact-copy p{color:var(--muted)}.contact-detail{display:flex;align-items:center;gap:12px;margin-top:25px;color:#c9d8f0;font-size:.9rem}.contact-detail span:first-child{width:37px;height:37px;border-radius:11px;display:grid;place-items:center;background:rgba(82,145,255,.13);color:#8fc2ff}.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.8rem;color:#c3d0e5;font-weight:600}.field input,.field textarea{width:100%;border:1px solid rgba(165,190,230,.16);border-radius:11px;background:rgba(4,10,20,.38);color:#fff;padding:13px 14px;resize:vertical;transition:.2s}.field input::placeholder,.field textarea::placeholder{color:#697b98}.field input:focus,.field textarea:focus{border-color:#579aff;outline:0;box-shadow:0 0 0 3px rgba(87,154,255,.12)}.field textarea{min-height:125px}.form-note{grid-column:1/-1;color:#8294b1;font-size:.75rem;margin:-3px 0 0}.contact-form .btn{justify-self:start}.form-status{grid-column:1/-1;color:#8fe4ce;font-size:.85rem;min-height:1.2em;margin:0}
+    /* faq/footer */
+    .faq-list{max-width:850px;display:grid;gap:11px}.faq-item{border:1px solid var(--line);border-radius:15px;background:rgba(17,26,43,.72);overflow:hidden}.faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;gap:15px;text-align:left;padding:19px 21px;background:none;border:0;color:#eef4ff;font-weight:700;cursor:pointer}.faq-question span:last-child{font-size:1.35rem;color:#8dbaff;transition:.2s}.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.faq-answer>div{overflow:hidden}.faq-answer p{color:var(--muted);font-size:.91rem;margin:0;padding:0 21px 19px}.faq-item.open .faq-answer{grid-template-rows:1fr}.faq-item.open .faq-question span:last-child{transform:rotate(45deg)}.footer{border-top:1px solid var(--line);padding:35px 0 25px;background:rgba(5,8,15,.45)}.footer-top{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-bottom:27px}.footer-brand p{color:#8192ad;font-size:.82rem;margin:8px 0 0}.footer-links{display:flex;gap:22px;flex-wrap:wrap;color:#9eacc3;font-size:.83rem}.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:20px;border-top:1px solid var(--line);color:#71829d;font-size:.76rem}.back-top{position:fixed;right:22px;bottom:22px;width:45px;height:45px;border:1px solid rgba(150,190,255,.25);border-radius:14px;background:#14213a;color:#fff;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:.2s;z-index:30}.back-top.visible{opacity:1;pointer-events:auto;transform:none}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:900px){.hero-grid{gap:20px}.hero-art{min-height:400px}.service-grid,.project-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}.contact-wrap{gap:28px;padding:30px}.process-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){.container{width:min(var(--max),calc(100% - 34px))}.section{padding:78px 0}.nav{height:68px}.nav-links{display:none;position:absolute;top:68px;left:17px;right:17px;padding:17px;border:1px solid var(--line);border-radius:16px;background:rgba(10,16,29,.98);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:12px 8px;border-bottom:1px solid var(--line)}.nav-links a:last-child{border:0}.nav-actions>.btn{display:none}.menu-toggle{display:block}.hero{padding:125px 0 55px;min-height:auto}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(3rem,13vw,4.5rem)}.hero-copy>p{font-size:1rem}.hero-art{min-height:365px;margin-top:8px}.visual-card{width:min(390px,88%)}.chip-one{right:0;top:25px}.chip-two{left:0;bottom:15px}.service-grid,.project-grid{grid-template-columns:1fr}.project-cover{height:190px}.about-grid,.contact-wrap{grid-template-columns:1fr}.about-panel{order:2}.contact-wrap{padding:25px 20px}.contact-form{grid-template-columns:1fr}.field.full,.form-note,.form-status{grid-column:auto}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-links{gap:14px 20px}}
+    @media(max-width:420px){.hero-buttons .btn{width:100%}.trust-row{align-items:flex-start}.process-grid{grid-template-columns:1fr}.visual-main h3{font-size:1.9rem}.float-chip{font-size:.7rem;padding:10px 12px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <a class="sr-only" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#accueil" aria-label="MZOUTI, accueil"><span class="brand-mark">MZ</span><span>MZOUTI<small>DIGITAL STUDIO</small></span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+        <a href="#services">Services</a><a href="#projets">Projets</a><a href="#apropos">À propos</a><a href="#methode">Méthode</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions"><a class="btn btn-primary" href="#contact">Parlons de votre idée <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button></div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Un studio. Des possibilités infinies.</span>
+          <h1>Le numérique,<br><span class="gradient">autrement.</span></h1>
+          <p>Nous imaginons des expériences digitales qui rendent les idées plus simples, les projets plus forts et la technologie plus accessible.</p>
+          <div class="hero-buttons"><a class="btn btn-primary" href="#projets">Explorer nos projets <span aria-hidden="true">↗</span></a><a class="btn btn-ghost" href="#services">Découvrir nos services <span aria-hidden="true">↓</span></a></div>
+          <div class="trust-row"><div class="avatars" aria-hidden="true"><span>M</span><span>Z</span><span>+</span></div><span>Curiosité · Créativité · Utilité</span></div>
+        </div>
+        <div class="hero-art reveal" aria-label="Illustration abstraite d'un espace de travail numérique">
+          <div class="orb"></div>
+          <div class="visual-card">
+            <div class="visual-top"><span>ESPACE CRÉATIF / 001</span><span class="dots"><i></i><i></i><i></i></span></div>
+            <div class="visual-main"><span class="mini">Penser. Construire. Améliorer.</span><h3>Des idées qui<br><span class="gradient">prennent vie.</span></h3><p>Une vision claire, une exécution soignée et une expérience qui compte.</p><div class="visual-bars"><span></span><span></span><span></span></div></div>
+            <div class="visual-bottom"><span>STUDIO MZOUTI</span><span>● EN CRÉATION</span></div>
+          </div>
+          <div class="float-chip chip-one"><span class="spark">✦</span> <strong>Créativité</strong>Sans limites</div>
+          <div class="float-chip chip-two"><strong>100% digital</strong>Conçu pour avancer ↗</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Ce que nous faisons</span><h2>Des solutions pensées<br><span class="gradient">pour le réel.</span></h2><p>De la première idée à sa mise en ligne, chaque détail doit avoir un objectif : apporter de la valeur.</p></div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5m8-5v5M7 14h3m4 0h3m-10 3h3"/></svg></div><h3>Web & expériences digitales</h3><p>Sites vitrines, plateformes et interfaces rapides, élégantes et adaptées à tous les écrans.</p><a class="service-link" href="#contact">Imaginer un site <span>↗</span></a></article>
+          <article class="service-card reveal"><div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.64 5.64l2.12 2.12m8.48 8.48 2.12 2.12m0-12.72-2.12 2.12m-8.48 8.48-2.12 2.12"/><circle cx="12" cy="12" r="5"/></svg></div><h3>Automatisation & outils</h3><p>Des outils pratiques pour simplifier les tâches répétitives et mieux organiser le travail.</p><a class="service-link" href="#contact">Optimiser un processus <span>↗</span></a></article>
+          <article class="service-card reveal"><div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 17 6-6 4 4 8-9"/><path d="M15 6h6v6"/><path d="M4 21h16"/></svg></div><h3>Conseil & stratégie</h3><p>Clarifier une vision, structurer un projet et choisir les bonnes étapes avant d'investir.</p><a class="service-link" href="#contact">Faire le point <span>↗</span></a></article>
+          <article class="service-card reveal"><div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 6h6m-6 4h6m-6 4h3m-1 5h2"/></svg></div><h3>Solutions mobiles</h3><p>Des parcours simples et des outils conçus pour être utiles sur téléphone comme sur ordinateur.</p><a class="service-link" href="#contact">Créer une solution <span>↗</span></a></article>
+          <article class="service-card reveal"><div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v12H4z"/><path d="m8 20 4-4 4 4M8 9h8m-8 3h5"/></svg></div><h3>Contenu & communication</h3><p>Des identités visuelles cohérentes et des contenus qui transmettent clairement votre message.</p><a class="service-link" href="#contact">Donner forme à une idée <span>↗</span></a></article>
+          <article class="service-card reveal"><div class="service-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div><h3>Maintenance & amélioration</h3><p>Suivi, corrections et évolutions pour garder vos outils fiables et agréables à utiliser.</p><a class="service-link" href="#contact">Améliorer l'existant <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projets">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Terrain de création</span><h2>Des idées en mouvement.</h2><p>Quelques exemples de directions et de produits numériques que nous aimons explorer.</p></div>
+        <div class="project-grid">
+          <article class="project-card reveal"><div class="project-cover"><div class="cover-logo">UP</div></div><div class="project-content"><div class="project-meta"><span>OUTIL WEB</span><span class="tag">Productivité</span></div><h3>Uptime Monitor</h3><p>Un tableau de bord simple pour surveiller la disponibilité de services et de sites web.</p></div></article>
+          <article class="project-card reveal"><div class="project-cover cover-two"><div class="cover-logo">FX</div></div><div class="project-content"><div class="project-meta"><span>ANALYSE</span><span class="tag">Données</span></div><h3>Insight Lab</h3><p>Une expérience de visualisation qui transforme des données complexes en informations lisibles.</p></div></article>
+          <article class="project-card reveal"><div class="project-cover cover-three"><div class="cover-logo">FL</div></div><div class="project-content"><div class="project-meta"><span>COMMUNAUTÉ</span><span class="tag">Média</span></div><h3>Football Plus</h3><p>Un espace éditorial pour partager des analyses, des débats et la passion du football.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="container about-grid">
+        <div class="about-panel reveal"><div class="about-stat"><span class="stat-number">01</span><p><strong>Une vision claire</strong><br>Comprendre le besoin avant de choisir la technologie.</p></div><div class="about-stat"><span class="stat-number">02</span><p><strong>Une approche humaine</strong><br>Des outils accessibles, utiles et faciles à prendre en main.</p></div><div class="about-stat"><span class="stat-number">03</span><p><strong>Une ambition durable</strong><br>Construire avec soin, apprendre et améliorer continuellement.</p></div></div>
+        <div class="about-text reveal"><span class="eyebrow">Qui sommes-nous ?</span><h2>La technologie doit ouvrir des portes, <span class="gradient">pas en fermer.</span></h2><p>MZOUTI est présenté ici comme un studio numérique indépendant, curieux et polyvalent. Notre idée est simple : utiliser le design et la technologie pour résoudre des problèmes concrets, avec des expériences qui restent compréhensibles.</p><ul class="check-list"><li><span class="check">✓</span> Des choix techniques adaptés au besoin</li><li><span class="check">✓</span> Une attention particulière aux détails</li><li><span class="check">✓</span> Une communication claire à chaque étape</li></ul><a class="btn btn-ghost" href="#contact">Construisons quelque chose <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section" id="methode">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">Notre méthode</span><h2>Simple dans le processus.<br><span class="gradient">Sérieux dans le résultat.</span></h2><p>Un projet avance mieux lorsque chaque étape est comprise et validée.</p></div>
+        <div class="process-grid"><article class="step-card reveal"><span class="step-num">01</span><h3>Écouter</h3><p>Comprendre votre objectif, votre public et les contraintes du projet.</p></article><article class="step-card reveal"><span class="step-num">02</span><h3>Concevoir</h3><p>Définir une structure, une expérience et un plan d'action réaliste.</p></article><article class="step-card reveal"><span class="step-num">03</span><h3>Construire</h3><p>Développer, vérifier les détails et tester les usages essentiels.</p></article><article class="step-card reveal"><span class="step-num">04</span><h3>Faire évoluer</h3><p>Publier, recueillir les retours et améliorer au fil du temps.</p></article></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container"><div class="contact-wrap reveal">
+        <div class="contact-copy"><span class="eyebrow">Et maintenant ?</span><h2>Une idée en tête ?<br><span class="gradient">Parlons-en.</span></h2><p>Un projet précis ou juste une première question ? Décris-moi ce que tu souhaites construire. Le formulaire prépare un message dans ton application e-mail.</p><div class="contact-detail"><span>✉</span><span>Contact par e-mail</span></div><div class="contact-detail"><span>⌁</span><span>Réponse et prochaines étapes à définir ensemble</span></div></div>
+        <form class="contact-form" id="contactForm">
+          <div class="field"><label for="name">Votre nom</label><input id="name" name="name" autocomplete="name" placeholder="Comment vous appelez-vous ?" required></div>
+          <div class="field"><label for="email">Votre e-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required></div>
+          <div class="field full"><label for="subject">Sujet</label><input id="subject" name="subject" placeholder="Parlons de votre projet" required></div>
+          <div class="field full"><label for="message">Votre message</label><textarea id="message" name="message" placeholder="Décrivez votre idée en quelques mots..." required></textarea></div>
+          <p class="form-note">Aucune donnée n'est envoyée à un serveur par cette page.</p>
+          <button class="btn btn-primary" type="submit">Préparer mon e-mail <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div></div>
+    </section>
+
+    <section class="section" id="faq" style="padding-top:10px">
+      <div class="container"><div class="section-head reveal"><span class="eyebrow">Questions fréquentes</span><h2>Avant de commencer.</h2></div><div class="faq-list reveal">
+        <article class="faq-item"><button class="faq-question" aria-expanded="false"><span>Est-ce que ce site fonctionne sans serveur ?</span><span>+</span></button><div class="faq-answer"><div><p>Oui. Cette page est un site statique : HTML, CSS et JavaScript sont directement exécutés par le navigateur. Elle peut être hébergée sur un service de sites statiques.</p></div></div></article>
+        <article class="faq-item"><button class="faq-question" aria-expanded="false"><span>Le formulaire de contact envoie-t-il les messages ?</span><span>+</span></button><div class="faq-answer"><div><p>Il ouvre l'application e-mail de l'utilisateur avec le message préparé. Pour recevoir les messages directement sur un serveur, il faudra connecter un service de formulaire ou un backend et remplacer l'adresse de destination dans le code.</p></div></div></article>
+        <article class="faq-item"><button class="faq-question" aria-expanded="false"><span>Puis-je modifier les textes et les couleurs ?</span><span>+</span></button><div class="faq-answer"><div><p>Bien sûr. Tout est regroupé dans un seul fichier index.html. Les couleurs principales sont définies au début du CSS dans les variables de :root.</p></div></div></article>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-top"><div class="footer-brand"><a class="brand" href="#accueil"><span class="brand-mark">MZ</span><span>MZOUTI<small>DIGITAL STUDIO</small></span></a><p>Des idées ambitieuses. Des expériences simples.</p></div><nav class="footer-links" aria-label="Liens de pied de page"><a href="#services">Services</a><a href="#projets">Projets</a><a href="#apropos">À propos</a><a href="#contact">Contact</a><a href="#faq">FAQ</a></nav></div><div class="footer-bottom"><span>© <span id="year"></span> MZOUTI. Tous droits réservés.</span><span>Conçu avec curiosité et précision.</span></div></div></footer>
+  <button class="back-top" id="backTop" aria-label="Retour en haut">↑</button>
+
+  <script>
+    (() => {
+      const header = document.getElementById('header');
+      const backTop = document.getElementById('backTop');
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('navLinks');
+      const year = document.getElementById('year');
+      year.textContent = new Date().getFullYear();
+
+      const onScroll = () => {
+        const moved = window.scrollY > 24;
+        header.classList.toggle('scrolled', moved);
+        backTop.classList.toggle('visible', window.scrollY > 500);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      menuToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Fermer le menu' : 'Ouvrir le menu');
+      });
+      navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+      }));
+      document.addEventListener('click', event => {
+        if (!navLinks.contains(event.target) && !menuToggle.contains(event.target)) {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+      backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      document.querySelectorAll('.faq-question').forEach(button => {
+        button.addEventListener('click', () => {
+          const item = button.closest('.faq-item');
+          const open = item.classList.toggle('open');
+          button.setAttribute('aria-expanded', String(open));
+        });
+      });
+
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('show');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach(item => observer.observe(item));
+      } else {
+        revealItems.forEach(item => item.classList.add('show'));
+      }
+
+      document.getElementById('contactForm').addEventListener('submit', event => {
+        event.preventDefault();
+        const form = event.currentTarget;
+        if (!form.reportValidity()) return;
+        const data = new FormData(form);
+        const recipient = 'contact@mzouti.com'; // À remplacer par votre adresse e-mail réelle.
+        const subject = encodeURIComponent(`[MZOUTI] ${data.get('subject')}`);
+        const body = encodeURIComponent(`Nom : ${data.get('name')}\nE-mail : ${data.get('email')}\n\nMessage :\n${data.get('message')}`);
+        document.getElementById('formStatus').textContent = 'Votre application e-mail va s’ouvrir avec le message préparé.';
+        window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      });
+    })();
+  </script>
+</body>
+</html>
